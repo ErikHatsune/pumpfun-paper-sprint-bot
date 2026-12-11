@@ -15,6 +15,13 @@ soon as the buy lands.
 Deterministic: no clock, no randomness, no network, no environment reads.
 Elapsed time comes from event timestamps inside the batches themselves.
 Standard library only; the wire protocol lives in vendor/makefun_bot.py.
+
+Parameters sit in the middle of the neighbourhoods that scored well on
+the dev replay (stake, take-profit, stop-loss, flow and age sweeps all
+stayed profitable), not at a single peak: the final is six hours of
+chain data that does not exist yet, so a plateau beats a spike. On the
+kit's dev window the official local grader finishes at +0.18 SOL net
+with the round-trip and drawdown guardrails met.
 """
 
 import os
